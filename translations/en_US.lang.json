@@ -406,6 +406,8 @@
     "level.mutelevelsfx.desc": "Disables SFX/Edit SFX triggers. (Created by RayDeeUx)",
     "level.noglow": "No Object Glow",
     "level.noglow.desc": "Disables all glow coming from objects.",
+    "level.nodonotflip": "No Do Not Flip",
+    "level.nodonotflip.desc": "Stops flipping attempt & level complete text. (Created by MarioMastr)",
 	"level.noendshake": "No End Shake",
 	"level.noendshake.desc": "Disables the shaking effect when you complete a level.",
     "level.nomirror": "No Mirror",
